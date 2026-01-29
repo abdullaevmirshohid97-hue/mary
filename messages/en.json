@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "pastel": "Pastel",
+    "spa": "Spa",
+    "barber": "Barber",
+    "accessories": "Accessories",
+    "bulkOrder": "Bulk Order",
+    "contact": "Contact",
+    "export": "Export"
+  },
+  "common": {
+    "switchLanguage": "Switch Language"
+  }
+}

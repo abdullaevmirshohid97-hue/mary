@@ -1,0 +1,16 @@
+{
+  "nav": {
+    "home": "Главная",
+    "catalog": "Каталог",
+    "pastel": "Пастель",
+    "spa": "Спа",
+    "barber": "Барбер",
+    "accessories": "Аксессуары",
+    "bulkOrder": "Оптовый заказ",
+    "contact": "Контакты",
+    "export": "Экспорт"
+  },
+  "common": {
+    "switchLanguage": "Сменить язык"
+  }
+}
